@@ -1,0 +1,51 @@
+*{
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.grid{
+    display: grid;
+    grid-template-columns: repeat(3, 30%);
+    grid-template-rows: repeat(3, 30%);
+    gap: 10px;
+    justify-items: center; /* horizontal alignment*/
+    align-items: center; /*vertical alignment*/
+    background-color: lightslategray;
+    padding: 5vh;
+    padding-bottom: 7vh;
+}
+
+.head{
+    background-color: aliceblue;
+}
+
+.item1{
+    background-color: lightgoldenrodyellow;
+}
+
+.item2{
+    background-color: lightblue;
+}
+
+.item3{
+    background-color: lightcoral;
+}
+
+.item4{
+    background-color: lightcyan;
+}
+
+.item5{
+    background-color: lightcyan;
+}
+
+.item6{
+    background-color: lightcyan;
+}
+
+.item7{
+    background-color: lightcyan;
+}
+
+.item8{
+    background-color: lightgreen;
+}

@@ -1,0 +1,68 @@
+*{
+    padding: 10px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 5vh;
+    border-radius: 2%;
+    padding-bottom: 15vh;
+}
+
+.grid{
+    display: grid;
+    grid-template-areas: 
+    "header header header header"
+    "main main main stat1"
+    "main main main stat2"
+    "bot1 bot2 bot3 bot3"
+    "bot5 bot5 bot6 bot6";
+    gap: 20px;
+    background-color: lightslategray;
+    text-align: center;
+    margin: 10px;
+    padding: 20px;
+    border-radius: 0%;
+}
+
+.head{
+    grid-area: header;
+    background-color: aliceblue;
+}
+
+.item1{
+    grid-area: main;
+    background-color: lightgoldenrodyellow;
+}
+
+.item2{
+    grid-area: stat1;
+    background-color: lightblue;
+}
+
+.item3{
+    grid-area: stat2;
+    background-color: lightcoral;
+}
+
+.item4{
+    grid-area: bot1;
+    background-color: lightcyan;
+}
+
+.item5{
+    grid-area: bot2;
+    background-color: lightcyan;
+}
+
+.item6{
+    grid-area: bot3;
+    background-color: lightcyan;
+}
+
+.item7{
+    grid-area: bot5;
+    background-color: lightcyan;
+}
+
+.item8{
+    grid-area: bot6;
+    background-color: lightgreen;
+}

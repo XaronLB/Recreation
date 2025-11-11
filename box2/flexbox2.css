@@ -1,0 +1,28 @@
+.box1, .box2, .box3{
+    width: 50px;
+    padding: 20px;
+    margin: 10px;
+    text-align: center;
+    color: white;
+}
+
+.box1{
+    background-color: red;
+}
+
+.box2{
+    background-color: green;
+}
+
+.box3{
+    background-color: blue;
+    order: 1;
+}
+
+.container{
+    height: 100px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center space-evenly stretch;
+    flex-wrap: wrap;
+}

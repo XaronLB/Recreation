@@ -1,0 +1,54 @@
+*{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 4vh;
+}
+
+.grid{
+    display: grid;
+    grid-template-areas: 
+    "head head head head"
+    "side main main main"
+    "side con1 con2 con3"
+    "foot foot foot foot";
+    justify-content: center;
+    justify-content: center;
+    gap: 5px;
+    background-color: lightslategray;
+    text-align: center;
+    padding: 5px;
+}
+
+.header{
+    grid-area: head;
+    background-color: lightblue;
+}
+
+.sidebar{
+    grid-area: side;
+    background-color: lightblue;
+}
+
+.main{
+    grid-area: main;
+    background-color: lightblue;
+}
+
+.c1{
+    grid-area: con1;
+    background-color: lightblue;
+}
+
+.c2{
+    grid-area: con2;
+    background-color: lightblue;
+}
+
+.c3{
+    grid-area: con3;
+    background-color: lightblue;
+}
+
+.foot{
+    grid-area: foot;
+    background-color: lightblue;
+}
